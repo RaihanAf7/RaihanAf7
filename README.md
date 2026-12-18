@@ -5,6 +5,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=435&lines=Web+Developer;CSS+%26+JavaScript+Enthusiast;Always+Learning" />
 </p>
 
+## 🚀 Projects
+
+| Project | Deskripsi | Tech |
+|---------|-----------|------|
+| [birthday-chelsa](https://github.com/RaihanAf7/birthday-chelsa) | Website ucapan ulang tahun | ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white) |
+| [casheerr_sweetmemories](https://github.com/RaihanAf7/casheerr_sweetmemories) | Aplikasi kasir Sweet Memories | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
+| [portofolioraihan](https://github.com/RaihanAf7/portofolioraihan) | Website portofolio pribadi | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white) |
+| [jQueryLogic](https://github.com/RaihanAf7/jQueryLogic) | Latihan logika jQuery | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
+
 ## 🛠️ Tech Stack
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -19,3 +28,4 @@
 ## 📫 Contact
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@hannxpzz)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rhnnadf_)
+
